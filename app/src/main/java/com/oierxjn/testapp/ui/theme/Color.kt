@@ -1,4 +1,4 @@
-package com.example.testapp.ui.theme
+package com.oierxjn.testapp.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

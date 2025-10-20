@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.example.testapp"
+    namespace = "com.oierxjn.testapp"
     compileSdk = 36
 
     defaultConfig {
